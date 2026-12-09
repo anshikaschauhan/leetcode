@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/anshikaschauhan/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/anshikaschauhan/leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anshikaschauhan/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/anshikaschauhan/leetcode/tree/master/0075-sort-colors) |
 | [0151-reverse-words-in-a-string](https://github.com/anshikaschauhan/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/anshikaschauhan/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/anshikaschauhan/leetcode/tree/master/0283-move-zeroes) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/anshikaschauhan/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/anshikaschauhan/leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anshikaschauhan/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/anshikaschauhan/leetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anshikaschauhan/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/anshikaschauhan/leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/anshikaschauhan/leetcode/tree/master/0189-rotate-array) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/anshikaschauhan/leetcode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/anshikaschauhan/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/anshikaschauhan/leetcode/tree/master/0268-missing-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/anshikaschauhan/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -164,4 +167,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/anshikaschauhan/leetcode/tree/master/0845-longest-mountain-in-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anshikaschauhan/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/anshikaschauhan/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
