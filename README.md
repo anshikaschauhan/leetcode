@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/anshikaschauhan/leetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anshikaschauhan/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/anshikaschauhan/leetcode/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anshikaschauhan/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/anshikaschauhan/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/anshikaschauhan/leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/anshikaschauhan/leetcode/tree/master/0217-contains-duplicate) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/anshikaschauhan/leetcode/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/anshikaschauhan/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anshikaschauhan/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/anshikaschauhan/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0735-asteroid-collision](https://github.com/anshikaschauhan/leetcode/tree/master/0735-asteroid-collision) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anshikaschauhan/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/anshikaschauhan/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/anshikaschauhan/leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/anshikaschauhan/leetcode/tree/master/0012-integer-to-roman) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/anshikaschauhan/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/anshikaschauhan/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/anshikaschauhan/leetcode/tree/master/0268-missing-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/anshikaschauhan/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
