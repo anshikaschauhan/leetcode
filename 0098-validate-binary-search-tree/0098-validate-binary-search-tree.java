@@ -15,13 +15,16 @@
  */
 class Solution {
     public boolean isValidBST(TreeNode root) {
-        return dfs(root, Long.MIN_VALUE, Long.MAX_VALUE);
+       return dfs(root, Long.MIN_VALUE, Long.MAX_VALUE); 
     }
-    private boolean dfs(TreeNode node, long small, long large){
-        if(node == null) {
+    private boolean dfs(TreeNode node, long small, long large)
+    {
+        if(node == null)
+        {
             return true;
         }
-        if(small >= node.val || node.val >= large){
+        if(small >= node.val || node.val >= large )
+        {
             return false;
         }
         boolean left = dfs(node.left, small, node.val);
