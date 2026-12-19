@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/anshikaschauhan/leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/anshikaschauhan/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/anshikaschauhan/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0242-valid-anagram](https://github.com/anshikaschauhan/leetcode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anshikaschauhan/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/anshikaschauhan/leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/anshikaschauhan/leetcode/tree/master/0443-string-compression) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/anshikaschauhan/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/anshikaschauhan/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anshikaschauhan/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/anshikaschauhan/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anshikaschauhan/leetcode/tree/master/0268-missing-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/anshikaschauhan/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Math
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/anshikaschauhan/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anshikaschauhan/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/anshikaschauhan/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/anshikaschauhan/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anshikaschauhan/leetcode/tree/master/0268-missing-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/anshikaschauhan/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Matrix
